@@ -3,6 +3,7 @@
 	<types>
 		<members>almd_SyncInventoryBatch</members>
 		<members>almd_paiBatchSyncHelper</members>
+		<members>almd_paiBatchSyncHelper2</members>
 		<name>ApexClass</name>
 	</types>
 	<version>68.0</version>
